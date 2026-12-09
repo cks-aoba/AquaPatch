@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aquapatch"
+version = "0.1.0"
+description = "Lightweight dual-channel Patch-TCN for aquaculture water quality forecasting"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6"]
+
+[tool.setuptools]
+packages = ["aquapatch"]
