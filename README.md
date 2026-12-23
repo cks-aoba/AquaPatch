@@ -2,6 +2,8 @@
 
 AquaPatch is a lightweight dual-channel Patch-TCN for multi-horizon water quality forecasting. The Fast branch encodes patches at the input sampling rate. The Slow branch first averages non-overlapping groups of six samples, then encodes patches at the coarser resolution. Each branch uses its own reversible instance normalization, depthwise separable causal convolutions, and target-specific heads. Forecast increments are added to the latest observation and the two forecasts are combined by a learned gate. The full A4 model contains 7,314 parameters, of which 16 belong to the gate.
 
+Paper：CEA
+
 ## Quick start
 
 Requires Python 3.10 or newer and PyTorch 2.6 or newer. From the repository root, run `python -m pip install -e .`.
